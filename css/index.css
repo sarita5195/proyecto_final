@@ -1,0 +1,373 @@
+/* Reset básico para empezar limpio */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background-image: url('../img/fondo.jpg');
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    background-repeat: no-repeat;
+    color: #ffffff;
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+    padding-top: 80px;
+}
+
+/* Menú de navegación fijo */
+.menu-navegacion {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    z-index: 1000;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px 50px;
+    background-color: rgba(18, 16, 36, 0.85);
+    backdrop-filter: blur(5px);
+    border-bottom: 1px solid rgba(214, 126, 241, 0.3);
+}
+
+.enlaces-menu {
+    display: flex;
+    gap: 60px;
+}
+
+.enlaces-menu a {
+    color: #ffffff;
+    text-decoration: none;
+    font-size: 16px;
+    font-weight: bold;
+    position: relative;
+    padding-bottom: 5px;
+    transition: color 0.3s ease;
+}
+
+.enlaces-menu a::after {
+    content: '';
+    position: absolute;
+    width: 0;
+    height: 2px;
+    bottom: 0;
+    left: 0;
+    background-color: #d67ef1;
+    transition: width 0.3s ease;
+}
+
+.enlaces-menu a:hover {
+    color: #d67ef1;
+}
+
+.enlaces-menu a:hover::after {
+    width: 100%;
+}
+
+/* Sección de Inicio (Biografía) */
+.seccion-inicio {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: flex-start;
+    padding: 40px 50px 80px 50px;
+    flex: 1;
+}
+
+.contenido-inicio {
+    width: 55%;
+    padding-right: 30px;
+    padding-top: 10px;
+}
+
+.fecha-nacimiento {
+    color: #d67ef1;
+    font-size: 12px;
+    letter-spacing: 2px;
+    margin-bottom: 25px;
+    font-weight: bold;
+}
+
+.titulo-principal {
+    font-size: 75px;
+    font-weight: bold;
+    margin-bottom: 15px;
+    margin-top: -15px;
+    line-height: 1;
+}
+
+.texto-morado {
+    color: #d67ef1;
+}
+
+.subtitulo {
+    font-size: 18px;
+    color: #d1d1d1;
+    margin-bottom: 20px;
+    font-weight: bold;
+}
+
+.texto-biografia-inicio {
+    font-size: 16px;
+    line-height: 1.6;
+    color: #e0e0e0;
+    text-align: justify;
+}
+
+.contenedor-foto-principal {
+    width: 45%;
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+}
+
+.foto-principal {
+    max-width: 100%;
+    height: auto;
+    border-radius: 10px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.5);
+}
+
+/* Galería de Fotos */
+.seccion-galeria {
+    padding: 20px 50px 60px 50px;
+}
+
+.contenedor-galeria {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+    max-width: 1000px;
+    margin: 0 auto;
+}
+
+.foto-galeria {
+    width: 100%;
+    height: 400px;
+    object-fit: cover;
+    border-radius: 10px;
+    transition: transform 0.3s;
+}
+
+.foto-galeria:hover {
+    transform: scale(1.05);
+}
+
+/* SECCIÓN: LOGROS */
+.seccion-logros {
+    padding: 60px 50px;
+    background-color: rgba(18, 16, 36, 0.7);
+    border-top: 1px solid rgba(214, 126, 241, 0.2);
+}
+
+.titulo-seccion {
+    text-align: center;
+    color: #d67ef1;
+    font-size: 32px;
+    margin-bottom: 40px;
+}
+
+.contenedor-logros {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    gap: 40px;
+    max-width: 1100px;
+    margin: 0 auto;
+}
+
+.columna-texto-logros {
+    flex: 1;
+    min-width: 300px;
+    max-width: 500px;
+    padding: 30px;
+    background: rgba(255, 255, 255, 0.05);
+    border-radius: 15px;
+    border-left: 4px solid #d67ef1;
+}
+
+.columna-texto-logros p {
+    font-size: 18px;
+    line-height: 1.8;
+    color: #e0e0e0;
+    margin-bottom: 20px;
+    text-align: justify;
+}
+
+.columna-texto-logros p:last-child {
+    margin-bottom: 0;
+}
+
+.columna-foto-logros {
+    flex: 1;
+    min-width: 300px;
+    max-width: 400px;
+    display: flex;
+    justify-content: center;
+}
+
+.foto-logros {
+    width: 100%;
+    height: auto;
+    border-radius: 15px;
+    box-shadow: 0 10px 30px rgba(214, 126, 241, 0.2);
+    border: 2px solid rgba(214, 126, 241, 0.3);
+}
+
+/* SECCIÓN: DATOS CURIOSOS */
+.seccion-datos {
+    padding: 60px 50px;
+    background-color: rgba(18, 16, 36, 0.6);
+    border-top: 1px solid rgba(214, 126, 241, 0.2);
+}
+
+.contenedor-datos-curiosos {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    gap: 40px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.columna-foto-datos {
+    flex: 1;
+    min-width: 300px;
+    max-width: 400px;
+    display: flex;
+    justify-content: center;
+}
+
+.foto-datos {
+    width: 100%;
+    height: auto;
+    border-radius: 15px;
+    box-shadow: 0 10px 30px rgba(214, 126, 241, 0.2);
+    border: 2px solid rgba(214, 126, 241, 0.3);
+}
+
+.columna-lista-datos {
+    flex: 1;
+    min-width: 300px;
+}
+
+.lista-curiosidades {
+    list-style: none;
+}
+
+.lista-curiosidades li {
+    position: relative;
+    padding-left: 30px;
+    margin-bottom: 25px;
+    font-size: 16px;
+    line-height: 1.6;
+    color: #e0e0e0;
+    text-align: justify;
+}
+
+.lista-curiosidades li::before {
+    content: '✦';
+    position: absolute;
+    left: 0;
+    top: 0;
+    color: #d67ef1;
+    font-size: 20px;
+}
+
+.lista-curiosidades li strong {
+    color: #ffffff;
+    display: block;
+    margin-bottom: 5px;
+    font-size: 17px;
+}
+
+/* =========================================
+   SECCIÓN: LEGADO (reemplaza Contacto)
+   ========================================= */
+.seccion-legado {
+    padding: 60px 50px;
+    background-color: rgba(18, 16, 36, 0.6);
+    border-top: 1px solid rgba(214, 126, 241, 0.2);
+}
+
+.contenedor-legado {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    gap: 40px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+/* Foto del legado (misma estética que .foto-datos y .foto-logros) */
+.columna-foto-legado {
+    flex: 1;
+    min-width: 300px;
+    max-width: 400px;
+    display: flex;
+    justify-content: center;
+}
+
+.foto-legado {
+    width: 100%;
+    height: auto;
+    border-radius: 15px;
+    box-shadow: 0 10px 30px rgba(214, 126, 241, 0.2);
+    border: 2px solid rgba(214, 126, 241, 0.3);
+}
+
+/* Tarjetas de legado */
+.columna-texto-legado {
+    flex: 1;
+    min-width: 300px;
+    max-width: 600px;
+}
+
+.lista-legado {
+    list-style: none;
+}
+
+.lista-legado li {
+    position: relative;
+    padding-left: 30px;
+    margin-bottom: 25px;
+    font-size: 16px;
+    line-height: 1.6;
+    color: #e0e0e0;
+    text-align: justify;
+}
+
+.lista-legado li::before {
+    content: '✦';
+    position: absolute;
+    left: 0;
+    top: 0;
+    color: #d67ef1;
+    font-size: 20px;
+}
+
+.lista-legado li strong {
+    color: #ffffff;
+    display: block;
+    margin-bottom: 5px;
+    font-size: 17px;
+}
+
+/* Pie de página */
+.pie-pagina {
+    background-color: rgba(18, 16, 36, 0.9);
+    text-align: center;
+    padding: 20px;
+    font-size: 14px;
+    color: #a0a0b0;
+    margin-top: auto;
+    border-top: 1px solid rgba(214, 126, 241, 0.2);
+}

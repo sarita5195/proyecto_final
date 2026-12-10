@@ -1,0 +1,16 @@
+const enlaceLegado = document.querySelector('a[href="#legado"]');
+const seccionLegado = document.getElementById('legado');
+
+enlaceLegado.addEventListener('click', function(evento) {
+    evento.preventDefault();
+    seccionLegado.scrollIntoView({ behavior: 'smooth' });
+});
+
+// 2. Botón de Datos Curiosos (Solo hace scroll suave)
+const enlaceDatos = document.querySelector('a[href="#datos"]');
+const seccionDatos = document.getElementById('datos');
+
+enlaceDatos.addEventListener('click', function(evento) {
+    evento.preventDefault();
+    seccionDatos.scrollIntoView({ behavior: 'smooth' });
+});
